@@ -1,10 +1,10 @@
 # 🧩 LeetCode Solutions
 
-![Progress](https://img.shields.io/badge/Progress-18-20-green) ![Easy](https://img.shields.io/badge/Easy-7-brightgreen) ![Medium](https://img.shields.io/badge/Medium-7-yellow) ![Hard](https://img.shields.io/badge/Hard-4-red)
+![Progress](https://img.shields.io/badge/Progress-19-20-green) ![Easy](https://img.shields.io/badge/Easy-8-brightgreen) ![Medium](https://img.shields.io/badge/Medium-7-yellow) ![Hard](https://img.shields.io/badge/Hard-4-red)
 
 ![C++](https://img.shields.io/badge/C++-4-blue) ![Java](https://img.shields.io/badge/Java-6-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-1-blue) ![Python](https://img.shields.io/badge/Python-5-blue)
 
-██████████████████░░ **18/20** problems
+███████████████████░ **19/20** problems
 
 ---
 
@@ -16,6 +16,7 @@
 |    9 | 🟢 Palindrome Number                   | ⚙️ C++      | [palindrome-number.cpp](9-palindrome-number/palindrome-number.cpp) |
 |   13 | 🟢 Roman to Integer                    | 🐍 Python   | [roman-to-integer.py](13-roman-to-integer/roman-to-integer.py) |
 |  584 | 🟢 Find Customer Referee               | 💻 N/A      | N/A |
+|  595 | 🟢 Big Countries                       | 💻 N/A      | N/A |
 | 1617 | 🔴 Stone Game IV                       | 🐍 Python   | [stone-game-iv.py](1617-stone-game-iv/stone-game-iv.py) |
 | 1908 | 🟢 Recyclable and Low Fat Products     | 💻 N/A      | N/A |
 | 2002 | 🔴 Stone Game VIII                     | 🐍 Python   | [stone-game-viii.py](2002-stone-game-viii/stone-game-viii.py) |
