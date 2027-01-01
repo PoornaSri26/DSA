@@ -2,7 +2,7 @@
 
 ![Progress](https://img.shields.io/badge/Progress-20-20-green) ![Easy](https://img.shields.io/badge/Easy-9-brightgreen) ![Medium](https://img.shields.io/badge/Medium-7-yellow) ![Hard](https://img.shields.io/badge/Hard-4-red)
 
-![C++](https://img.shields.io/badge/C++-4-blue) ![Java](https://img.shields.io/badge/Java-6-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-1-blue) ![Python](https://img.shields.io/badge/Python-5-blue)
+![Python](https://img.shields.io/badge/Python-5-blue) ![Java](https://img.shields.io/badge/Java-6-blue) ![C++](https://img.shields.io/badge/C++-4-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-1-blue)
 
 ████████████████████ **20/20** problems
 
