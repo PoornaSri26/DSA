@@ -1,10 +1,10 @@
 # 🧩 LeetCode Solutions
 
-![Progress](https://img.shields.io/badge/Progress-20-20-green) ![Easy](https://img.shields.io/badge/Easy-9-brightgreen) ![Medium](https://img.shields.io/badge/Medium-7-yellow) ![Hard](https://img.shields.io/badge/Hard-4-red)
+![Progress](https://img.shields.io/badge/Progress-21-20-green) ![Easy](https://img.shields.io/badge/Easy-10-brightgreen) ![Medium](https://img.shields.io/badge/Medium-7-yellow) ![Hard](https://img.shields.io/badge/Hard-4-red)
 
-![Python](https://img.shields.io/badge/Python-5-blue) ![Java](https://img.shields.io/badge/Java-6-blue) ![C++](https://img.shields.io/badge/C++-4-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-1-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-1-blue) ![Java](https://img.shields.io/badge/Java-7-blue) ![C++](https://img.shields.io/badge/C++-4-blue) ![Python](https://img.shields.io/badge/Python-5-blue)
 
-████████████████████ **20/20** problems
+████████████████████ **21/20** problems
 
 ---
 
@@ -15,6 +15,7 @@
 |    2 | 🟡 Add Two Numbers                     | ⚙️ C++      | [add-two-numbers.cpp](2-add-two-numbers/add-two-numbers.cpp) |
 |    9 | 🟢 Palindrome Number                   | ⚙️ C++      | [palindrome-number.cpp](9-palindrome-number/palindrome-number.cpp) |
 |   13 | 🟢 Roman to Integer                    | 🐍 Python   | [roman-to-integer.py](13-roman-to-integer/roman-to-integer.py) |
+|  278 | 🟢 First Bad Version                   | ☕ Java     | [first-bad-version.java](278-first-bad-version/first-bad-version.java) |
 |  584 | 🟢 Find Customer Referee               | 💻 N/A      | N/A |
 |  595 | 🟢 Big Countries                       | 💻 N/A      | N/A |
 | 1258 | 🟢 Article Views I                     | 💻 N/A      | N/A |
