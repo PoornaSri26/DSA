@@ -1,10 +1,10 @@
 # 🧩 LeetCode Solutions
 
-![Progress](https://img.shields.io/badge/Progress-21-20-green) ![Easy](https://img.shields.io/badge/Easy-10-brightgreen) ![Medium](https://img.shields.io/badge/Medium-7-yellow) ![Hard](https://img.shields.io/badge/Hard-4-red)
+![Progress](https://img.shields.io/badge/Progress-22-20-green) ![Easy](https://img.shields.io/badge/Easy-11-brightgreen) ![Medium](https://img.shields.io/badge/Medium-7-yellow) ![Hard](https://img.shields.io/badge/Hard-4-red)
 
-![Python](https://img.shields.io/badge/Python-5-blue) ![Java](https://img.shields.io/badge/Java-7-blue) ![C++](https://img.shields.io/badge/C++-4-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-1-blue)
+![Python](https://img.shields.io/badge/Python-5-blue) ![Java](https://img.shields.io/badge/Java-7-blue) ![C++](https://img.shields.io/badge/C++-5-blue) ![JavaScript](https://img.shields.io/badge/JavaScript-1-blue)
 
-████████████████████ **21/20** problems
+████████████████████ **22/20** problems
 
 ---
 
@@ -18,6 +18,7 @@
 |  278 | 🟢 First Bad Version                   | ☕ Java     | [first-bad-version.java](278-first-bad-version/first-bad-version.java) |
 |  584 | 🟢 Find Customer Referee               | 💻 N/A      | N/A |
 |  595 | 🟢 Big Countries                       | 💻 N/A      | N/A |
+|  643 | 🟢 Maximum Average Subarray I          | ⚙️ C++      | [maximum-average-subarray-i.cpp](643-maximum-average-subarray-i/maximum-average-subarray-i.cpp) |
 | 1258 | 🟢 Article Views I                     | 💻 N/A      | N/A |
 | 1617 | 🔴 Stone Game IV                       | 🐍 Python   | [stone-game-iv.py](1617-stone-game-iv/stone-game-iv.py) |
 | 1908 | 🟢 Recyclable and Low Fat Products     | 💻 N/A      | N/A |
